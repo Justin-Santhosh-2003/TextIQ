@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/TextIQ/static/css/main.83ad3006.css",
+    "main.js": "/TextIQ/static/js/main.91d24655.js",
+    "static/js/239.9afe5ade.chunk.js": "/TextIQ/static/js/239.9afe5ade.chunk.js",
+    "static/js/977.b1c409df.chunk.js": "/TextIQ/static/js/977.b1c409df.chunk.js",
+    "static/js/455.0bb4c63a.chunk.js": "/TextIQ/static/js/455.0bb4c63a.chunk.js",
+    "static/js/453.43e500ca.chunk.js": "/TextIQ/static/js/453.43e500ca.chunk.js",
+    "index.html": "/TextIQ/index.html",
+    "main.83ad3006.css.map": "/TextIQ/static/css/main.83ad3006.css.map",
+    "main.91d24655.js.map": "/TextIQ/static/js/main.91d24655.js.map",
+    "239.9afe5ade.chunk.js.map": "/TextIQ/static/js/239.9afe5ade.chunk.js.map",
+    "977.b1c409df.chunk.js.map": "/TextIQ/static/js/977.b1c409df.chunk.js.map",
+    "455.0bb4c63a.chunk.js.map": "/TextIQ/static/js/455.0bb4c63a.chunk.js.map",
+    "453.43e500ca.chunk.js.map": "/TextIQ/static/js/453.43e500ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.83ad3006.css",
+    "static/js/main.91d24655.js"
+  ]
+}
